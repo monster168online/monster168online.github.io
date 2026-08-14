@@ -414,7 +414,7 @@
       </ul>
     </section>
 	<footer class="footer">
-	  <span class="typing-gold">MONSTER168 x CxG</span>
+	  <span class="typing-gold">MONSTER168 x jhon</span>
 	</footer>
   </div>
 </body>
